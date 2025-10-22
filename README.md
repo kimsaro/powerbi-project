@@ -1,2 +1,2 @@
 # powerbi-project
-dashboard
+sales dashboard
